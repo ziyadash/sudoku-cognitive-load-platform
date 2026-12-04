@@ -1,0 +1,22 @@
+# dependencies
+node_modules/
+
+# environment files (for future)
+.env
+.env.*
+!.env.example
+!.env.example
+
+# lint caches
+.eslintcache
+client/.eslintcache
+server/.eslintcache
+server/sessions
+server/surveys
+server/dist
+
+coverage
+server/config.json
+
+# Docker session data (bind mount target)
+data/

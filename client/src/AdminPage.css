@@ -1,0 +1,447 @@
+/* ── Admin Dashboard ────────────────────────────────────────────── */
+.admin-page {
+  min-height: 100vh;
+  width: 100%;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.admin-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 36px;
+  background: #1e293b;
+  color: white;
+}
+
+.admin-header h1 {
+  margin: 0;
+  font-size: 2.1rem;
+  font-weight: 700;
+}
+
+.admin-header p {
+  margin: 8px 0 0;
+  color: #cbd5e1;
+  font-size: 1rem;
+}
+
+.new-session-btn {
+  border: none;
+  border-radius: 10px;
+  background: #3b82f6;
+  color: white;
+  padding: 14px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.admin-tabs {
+  display: flex;
+  gap: 40px;
+  padding: 0 36px;
+  background: white;
+  border-bottom: 1px solid #dbe2ea;
+}
+
+.tab {
+  background: none;
+  border: none;
+  padding: 18px 0 14px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #6b7280;
+  border-bottom: 3px solid transparent;
+  cursor: pointer;
+}
+
+.tab.curr {
+  color: #2563eb;
+  border-bottom-color: #2563eb;
+}
+
+.admin-content {
+  padding: 36px;
+}
+
+.card {
+  width: 100%;
+  max-width: 95%;
+  background: white;
+  border: 1px solid #dbe2ea;
+  border-radius: 16px;
+  padding: 32px 38px;
+}
+
+.card h2 {
+  margin: 0 0 24px;
+  font-size: 2rem;
+  color: #273449;
+}
+
+.content-top {
+  max-width: 1650px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 22px;
+}
+
+.section-title {
+  margin: 0;
+  font-size: 2rem;
+  color: #273449;
+}
+
+.side-btn {
+  border: none;
+  border-radius: 10px;
+  background: #6d28d9;
+  color: white;
+  padding: 12px 24px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.session-card {
+  max-width: 1650px;
+  background: white;
+  border: 1px solid #dbe2ea;
+  border-radius: 16px;
+  padding: 26px 34px 20px;
+  margin-bottom: 28px;
+}
+
+.session-top {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.session-id {
+  font-size: 0.95rem;
+  color: #6b7280;
+  letter-spacing: 0.04em;
+}
+
+.status {
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.status.complete {
+  background: #dff3e3;
+  color: #256f3a;
+}
+
+.status.in-progress {
+  background: #f8ebc3;
+  color: #a16207;
+}
+
+.status.incomplete {
+  background: #fff3cd;
+  color: #92400e;
+}
+
+.status.corrupted {
+  background: #fde8e8;
+  color: #b91c1c;
+}
+
+.status.invalid {
+  background: #f3e8ff;
+  color: #7c3aed;
+}
+
+.session-actions {
+  margin-left: auto;
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.csv-btn {
+  background: #f8fbff;
+  color: #2ca11a;
+  border: 1px solid #1a9b3d;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.survey-btn {
+  background: #f8fbff;
+  color: #2563eb;
+  border: 1px solid #b8d1fb;
+  border-radius: 8px;
+  padding: 10px 14px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.session-name {
+  margin-top: 22px;
+  font-size: 1.15rem;
+  color: #374151;
+}
+
+.session-time {
+  margin-top: 14px;
+  font-size: 0.98rem;
+  color: #7c8798;
+}
+
+.settings-card {
+  width: 100%;
+  max-width: 95%;
+  background: white;
+  border: 1px solid #dbe2ea;
+  border-radius: 16px;
+  padding: 28px 32px;
+}
+
+.settings-card-title {
+  margin: 0 0 14px;
+  font-size: 1.8rem;
+  color: #273449;
+}
+
+.setting-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  padding: 22px 0;
+  border-top: 1px solid #e5eaf1;
+}
+
+.setting-text {
+  max-width: 700px;
+}
+
+.setting-name {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: #273449;
+  margin-bottom: 6px;
+}
+
+.setting-desc {
+  font-size: 0.98rem;
+  color: #7b8798;
+}
+
+.toggle {
+  width: 52px;
+  height: 30px;
+  border: none;
+  border-radius: 999px;
+  position: relative;
+  padding: 0;
+  cursor: pointer;
+  transition: 0.2s ease;
+  flex-shrink: 0;
+}
+
+.toggle.on {
+  background: #62bd56;
+}
+
+.toggle.off {
+  background: #d76161;
+}
+
+.toggle-switch {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: white;
+  transition: 0.2s ease;
+}
+
+.toggle.on .toggle-switch {
+  transform: translateX(22px);
+}
+
+.toggle.off .toggle-switch {
+  transform: translateX(0);
+}
+
+/* ── Puzzle Editor ──────────────────────────────────────────── */
+.puzzle-editor-tabs {
+  display: flex;
+  gap: 0;
+  margin-bottom: 16px;
+}
+
+.puzzle-editor-tab {
+  background: #f1f5f9;
+  border: 1px solid #dbe2ea;
+  border-bottom: none;
+  padding: 10px 20px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #6b7280;
+  cursor: pointer;
+  border-radius: 8px 8px 0 0;
+}
+
+.puzzle-editor-tab.active {
+  background: white;
+  color: #2563eb;
+  border-color: #2563eb;
+  border-bottom: 2px solid white;
+  margin-bottom: -1px;
+}
+
+.puzzle-editor-grid {
+  --color-surface: #ffffff;
+  --color-border-thin: #c8d0dc;
+  --color-border-thick: #c8d0dc;
+  --color-text-primary: #1a1a2e;
+  --color-accent: #2a5a9e;
+  --color-cell-selected: #3d6eb4;
+  --color-cell-selected-text: #ffffff;
+  --color-cell-highlighted: #dce8fa;
+  --color-cell-same: #b8d0f0;
+  --color-cell-hover: #e8f0fb;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 0;
+}
+
+.puzzle-editor-clear-btn {
+  display: block;
+  margin: 12px auto 0;
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 10px 24px;
+  font-size: 0.95rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.puzzle-editor-clear-btn:hover {
+  background: #dc2626;
+}
+
+/* ── Start Experiment button ─────────────────────────────────────── */
+.start-experiment-btn {
+  border: none;
+  border-radius: 10px;
+  background: #16a34a;
+  color: white;
+  padding: 14px 28px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.start-experiment-btn:hover {
+  background: #15803d;
+}
+
+/* ── Header device check section ───────────────────────────────── */
+.device-check-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  margin-right: auto;  
+  margin-left: auto;    
+}
+
+.device-check-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.check-devices-btn {
+  padding: 8px 18px;
+  font-size: 0.88rem;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.device-error-msg {
+  font-size: 0.82rem;
+  color: #fca5a5;
+  text-align: center;
+  line-height: 1.4;
+}
+
+.device-status-items {
+  display: flex;
+  gap: 20px;  /* ← space BETWEEN each device item (Webcam, Audio, etc.) */
+}
+
+.device-status-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;  /* ← space BETWEEN the dot and its label */
+  font-size: 0.9rem;
+  color: #e2e8f0;
+}
+
+/* Status dot - green when OK, red when there is a problem */
+.device-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  display: inline-block;
+}
+
+.device-dot--ok {
+  background: #4ade80;
+  box-shadow: 0 0 6px rgba(74, 222, 128, 0.6);
+}
+
+.device-dot--idle {
+  background: #94a3b8;
+  box-shadow: none;
+}
+
+.device-dot--error {
+  background: #f87171;
+  box-shadow: 0 0 6px rgba(248, 113, 113, 0.6);
+}
+
+/* ── Survey URL input ────────────────────────────────────────────── */
+.survey-url-input {
+  width: 340px;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.93rem;
+  color: #1e293b;
+  background: #f8faff;
+  font-family: inherit;
+  outline: none;
+  transition: border-color 0.2s;
+  flex-shrink: 0;
+}
+
+.survey-url-input:focus {
+  border-color: #3b82f6;
+}

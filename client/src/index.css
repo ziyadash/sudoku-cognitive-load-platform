@@ -1,0 +1,93 @@
+/* ── Theme variables ─────────────────────────────────────────── */
+:root {
+  /* Dark theme (default) */
+  --color-bg: #0f0f1a;
+  --color-surface: #16213e;
+  --color-border-thin: #3a3a4a;
+  --color-border-thick: #b0b8cc;
+  --color-text-primary: #e8e8f0;
+  --color-text-dim: #888;
+  --color-accent: #7eb8f7;
+  --color-accent-strong: #3d6eb4;
+  --color-cell-selected: #3d6eb4;
+  --color-cell-selected-text: #ffffff;
+  --color-cell-highlighted: #1e2f50;
+  --color-cell-same: #2a4a7a;
+  --color-cell-hover: #253c6e;
+  --color-title: #c8d8f0;
+  --color-btn-bg: #1a1a2e;
+  --color-btn-border: #3a3a50;
+  --color-erase-hover: #e05c5c;
+  --color-erase-hover-bg: #2a1a1a;
+  --color-drag-over: #4a8fd0;
+}
+
+[data-theme='light'] {
+  --color-bg: #f0f4f8;
+  --color-surface: #ffffff;
+  --color-border-thin: #c8d0dc;
+  --color-border-thick: #2a3a5c;
+  --color-text-primary: #1a1a2e;
+  --color-text-dim: #888;
+  --color-accent: #2a5a9e;
+  --color-accent-strong: #1a3a6e;
+  --color-cell-selected: #3d6eb4;
+  --color-cell-selected-text: #ffffff;
+  --color-cell-highlighted: #dce8fa;
+  --color-cell-same: #b8d0f0;
+  --color-cell-hover: #e8f0fb;
+  --color-title: #1a3060;
+  --color-btn-bg: #f8faff;
+  --color-btn-border: #c0c8d8;
+  --color-erase-hover: #cc3333;
+  --color-erase-hover-bg: #fff0f0;
+  --color-drag-over: #3d8ad4;
+}
+
+/* ── Base styles ─────────────────────────────────────────────── */
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html, body, #root {
+  width: 100%;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-bg);
+  color: var(--color-text-primary);
+  transition: background-color 0.2s, color 0.2s;
+}
+
+button {
+  border-radius: 8px;
+  border: 1px solid transparent;
+  padding: 0.6em 1.2em;
+  font-size: 1em;
+  font-weight: 500;
+  font-family: inherit;
+  background-color: var(--color-btn-bg);
+  color: var(--color-text-primary);
+  cursor: pointer;
+  transition: border-color 0.2s, background-color 0.2s, color 0.2s;
+  /* Fix text centering */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+
+button:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 2px;
+}

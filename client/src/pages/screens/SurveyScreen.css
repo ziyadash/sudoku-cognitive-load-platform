@@ -1,0 +1,83 @@
+/* SurveyScreen.css - Style specifically for the survey page.
+   Used by SurveyScreen.jsx. Mainly changes the colour of the
+   screen and elements. */
+
+/* ── Full-page wrapper ───────────────────────────────────────────── */
+.screen-page-survey {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 2rem;
+  box-sizing: border-box;
+  background-color: #02110c;
+}
+
+/* ── Centred content card ────────────────────────────────────────── */
+.screen-card-survey {
+  background: #0d241b;
+  border: 2px solid #2fae66;
+  border-radius: 16px;
+  padding: 3rem 3.5rem;
+  text-align: center;
+  max-width: 800px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+}
+
+/* ── Side-by-side QR codes ───────────────────────────────────────── */
+.survey-qr-row {
+  display: flex;
+  gap: 3rem;
+  justify-content: center;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.survey-qr-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.survey-participant-label {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #86efac;
+  letter-spacing: 0.03em;
+}
+
+.screen-title-survey {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #86efac;
+  margin: 0;
+}
+
+/* ── Survey primary button ───────────────────────────────────────── */
+.screen-btn-survey {
+  margin-top: 0.5rem;
+  padding: 0.75rem 2.5rem;
+  font-size: 1rem;
+  font-weight: 600;
+  background-color: #2f8f57;
+  color: #fff;
+  cursor: pointer;
+  transition: opacity 0.15s;
+}
+
+.screen-btn-survey:hover {
+  opacity: 0.85;
+}
+
+/* Fallback text link under the QR code */
+.survey-link-survey {
+  font-size: 0.88rem;
+  color: #4ade80;
+  text-decoration: underline;
+  margin-top: -0.25rem;
+}

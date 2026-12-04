@@ -1,0 +1,45 @@
+/* SetupScreen.css - Styles for the facilitator setup screen */
+
+.setup-fields {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  width: 100%;
+  max-width: 360px;
+  text-align: left;
+}
+
+.setup-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.setup-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #a78bfa;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.setup-input {
+  background: #120d24;
+  border: 1px solid #4c1d95;
+  border-radius: 8px;
+  color: #f1f5f9;
+  font-size: 1rem;
+  padding: 10px 14px;
+  outline: none;
+  transition: border-color 0.15s;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.setup-input:focus {
+  border-color: #7c3aed;
+}
+
+.setup-input::placeholder {
+  color: #4b5563;
+}

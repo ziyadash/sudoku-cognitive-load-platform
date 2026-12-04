@@ -1,0 +1,92 @@
+/* LoginPage.css - Styles for the stub researcher login screen.
+   Uses the admin light palette to visually distinguish the
+   researcher-facing pages from the participant-facing experiment flow. */
+
+.login-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f1f5f9;
+}
+
+.login-card {
+  background: white;
+  border: 1px solid #dbe2ea;
+  border-radius: 16px;
+  padding: 3rem 3.5rem;
+  width: 100%;
+  max-width: 420px;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.07);
+  text-align: center;
+}
+
+.login-title {
+  margin: 0 0 0.25rem;
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: #1e293b;
+}
+
+.login-sub {
+  margin: 0 0 2rem;
+  color: #64748b;
+  font-size: 0.98rem;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  text-align: left;
+}
+
+.login-label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  font-size: 0.93rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.login-input {
+  padding: 0.65rem 0.9rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 1rem;
+  color: #1e293b;
+  background: #f8faff;
+  transition: border-color 0.2s;
+  outline: none;
+  font-family: inherit;
+}
+
+.login-input:focus {
+  border-color: #3b82f6;
+}
+
+.login-btn {
+  margin-top: 0.5rem;
+  padding: 0.75rem;
+  background: #1e293b;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+  width: 100%;
+}
+
+.login-btn:hover {
+  background: #334155;
+}
+
+/* Small disclaimer note beneath the form */
+.login-stub-note {
+  margin: 1.5rem 0 0;
+  font-size: 0.82rem;
+  color: #94a3b8;
+}

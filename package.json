@@ -1,0 +1,34 @@
+{
+  "name": "capstone-project-26t1-3900-h18a-date",
+  "private": true,
+  "scripts": {
+    "client": "npm run dev -w client",
+    "server": "npm run dev -w server",
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "lint": "npm run lint -w client && npm run lint -w server"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ziyadash/sudoku-cognitive-load-platform.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ziyadash/sudoku-cognitive-load-platform/issues"
+  },
+  "homepage": "https://github.com/ziyadash/sudoku-cognitive-load-platform#readme",
+  "workspaces": [
+    "client",
+    "server"
+  ],
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "react-router-dom": "^7.13.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  }
+}
